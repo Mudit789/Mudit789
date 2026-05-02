@@ -1,5 +1,5 @@
 # 💫 About Me:
-i am currently learning new things regularly<br>i know HTML,JAVASCRIPT,PYTHON C,C++,SQL,MONGODB,PLSQL<br>i can m ake new projects to improve and  levelup my skills<br>
+I am currently learning new things regularly<br>I know HTML,JAVASCRIPT,PYTHON C,C++,SQL,MONGODB,PLSQL<br>Ican m ake new projects to improve and  levelup my skills<br>
 
 
 ## 🌐 Socials:
